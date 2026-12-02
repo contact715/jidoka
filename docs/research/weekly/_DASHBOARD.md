@@ -1,4 +1,4 @@
-# Kaizen Dashboard — 2026-W48
+# Kaizen Dashboard — 2026-W49
 
 _Generated from the outcome ledger. Regenerate: `node scripts/kaizen-engine.mjs --dashboard` (or any `node scripts/kaizen-audit.mjs` run)._
 
